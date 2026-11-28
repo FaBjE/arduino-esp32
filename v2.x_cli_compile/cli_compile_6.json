@@ -84,9 +84,9 @@
                     },
 {"name": "HTTPUpdateServer/examples/WebUpdater",
                     "sizes": [{
-                            "flash_bytes": 768921,
+                            "flash_bytes": 769753,
                             "flash_percentage": 24,
-                            "ram_bytes": 44544,
+                            "ram_bytes": 44560,
                             "ram_percentage": 13
                             }]
                     },
@@ -153,7 +153,7 @@
                     },
 {"name": "HTTPUpdateServer/examples/WebUpdater",
                     "sizes": [{
-                            "flash_bytes": 744978,
+                            "flash_bytes": 745838,
                             "flash_percentage": 23,
                             "ram_bytes": 39520,
                             "ram_percentage": 12

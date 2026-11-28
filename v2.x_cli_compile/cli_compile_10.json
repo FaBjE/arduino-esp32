@@ -60,7 +60,7 @@
                     },
 {"name": "WebServer/examples/AdvancedWebServer",
                     "sizes": [{
-                            "flash_bytes": 751097,
+                            "flash_bytes": 751161,
                             "flash_percentage": 23,
                             "ram_bytes": 44272,
                             "ram_percentage": 13
@@ -68,7 +68,7 @@
                     },
 {"name": "WebServer/examples/FSBrowser",
                     "sizes": [{
-                            "flash_bytes": 787821,
+                            "flash_bytes": 787889,
                             "flash_percentage": 25,
                             "ram_bytes": 44256,
                             "ram_percentage": 13
@@ -76,7 +76,7 @@
                     },
 {"name": "WebServer/examples/HelloServer",
                     "sizes": [{
-                            "flash_bytes": 749929,
+                            "flash_bytes": 749993,
                             "flash_percentage": 23,
                             "ram_bytes": 44272,
                             "ram_percentage": 13
@@ -84,7 +84,7 @@
                     },
 {"name": "WebServer/examples/HttpAdvancedAuth",
                     "sizes": [{
-                            "flash_bytes": 764649,
+                            "flash_bytes": 764709,
                             "flash_percentage": 24,
                             "ram_bytes": 46512,
                             "ram_percentage": 14
@@ -92,7 +92,7 @@
                     },
 {"name": "WebServer/examples/HttpBasicAuth",
                     "sizes": [{
-                            "flash_bytes": 764677,
+                            "flash_bytes": 764737,
                             "flash_percentage": 24,
                             "ram_bytes": 46480,
                             "ram_percentage": 14
@@ -169,7 +169,7 @@
                     },
 {"name": "WebServer/examples/AdvancedWebServer",
                     "sizes": [{
-                            "flash_bytes": 727014,
+                            "flash_bytes": 727078,
                             "flash_percentage": 23,
                             "ram_bytes": 39232,
                             "ram_percentage": 11
@@ -177,7 +177,7 @@
                     },
 {"name": "WebServer/examples/FSBrowser",
                     "sizes": [{
-                            "flash_bytes": 763678,
+                            "flash_bytes": 763742,
                             "flash_percentage": 24,
                             "ram_bytes": 39240,
                             "ram_percentage": 11
@@ -190,7 +190,7 @@
                 "sketches": [
 {"name": "WebServer/examples/HttpAdvancedAuth",
                     "sizes": [{
-                            "flash_bytes": 792906,
+                            "flash_bytes": 792978,
                             "flash_percentage": 25,
                             "ram_bytes": 40492,
                             "ram_percentage": 12
@@ -198,7 +198,7 @@
                     },
 {"name": "WebServer/examples/HttpBasicAuth",
                     "sizes": [{
-                            "flash_bytes": 792958,
+                            "flash_bytes": 793030,
                             "flash_percentage": 25,
                             "ram_bytes": 40476,
                             "ram_percentage": 12
@@ -206,7 +206,7 @@
                     },
 {"name": "WebServer/examples/MultiHomedServers",
                     "sizes": [{
-                            "flash_bytes": 790220,
+                            "flash_bytes": 790292,
                             "flash_percentage": 25,
                             "ram_bytes": 37988,
                             "ram_percentage": 11
@@ -214,7 +214,7 @@
                     },
 {"name": "WebServer/examples/PathArgServer",
                     "sizes": [{
-                            "flash_bytes": 1024044,
+                            "flash_bytes": 1024116,
                             "flash_percentage": 32,
                             "ram_bytes": 43308,
                             "ram_percentage": 13
@@ -222,7 +222,7 @@
                     },
 {"name": "WebServer/examples/SDWebServer",
                     "sizes": [{
-                            "flash_bytes": 846650,
+                            "flash_bytes": 846722,
                             "flash_percentage": 26,
                             "ram_bytes": 38484,
                             "ram_percentage": 11
@@ -230,7 +230,7 @@
                     },
 {"name": "WebServer/examples/SimpleAuthentification",
                     "sizes": [{
-                            "flash_bytes": 755340,
+                            "flash_bytes": 755412,
                             "flash_percentage": 24,
                             "ram_bytes": 36100,
                             "ram_percentage": 11
@@ -238,7 +238,7 @@
                     },
 {"name": "WebServer/examples/UploadHugeFile",
                     "sizes": [{
-                            "flash_bytes": 1058324,
+                            "flash_bytes": 1058396,
                             "flash_percentage": 33,
                             "ram_bytes": 41748,
                             "ram_percentage": 12
@@ -246,9 +246,9 @@
                     },
 {"name": "WebServer/examples/WebUpdate",
                     "sizes": [{
-                            "flash_bytes": 780340,
-                            "flash_percentage": 24,
-                            "ram_bytes": 38452,
+                            "flash_bytes": 786740,
+                            "flash_percentage": 25,
+                            "ram_bytes": 38468,
                             "ram_percentage": 11
                             }]
                     },
@@ -339,7 +339,7 @@
                     },
 {"name": "WebServer/examples/AdvancedWebServer",
                     "sizes": [{
-                            "flash_bytes": 803733,
+                            "flash_bytes": 803793,
                             "flash_percentage": 25,
                             "ram_bytes": 47056,
                             "ram_percentage": 14
@@ -347,7 +347,7 @@
                     },
 {"name": "WebServer/examples/FSBrowser",
                     "sizes": [{
-                            "flash_bytes": 850021,
+                            "flash_bytes": 850093,
                             "flash_percentage": 27,
                             "ram_bytes": 47188,
                             "ram_percentage": 14
@@ -355,7 +355,7 @@
                     },
 {"name": "WebServer/examples/HelloServer",
                     "sizes": [{
-                            "flash_bytes": 802185,
+                            "flash_bytes": 802245,
                             "flash_percentage": 25,
                             "ram_bytes": 46948,
                             "ram_percentage": 14

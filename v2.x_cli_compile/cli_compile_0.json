@@ -12,7 +12,7 @@
                     },
 {"name": "ArduinoOTA/examples/OTAWebUpdater",
                     "sizes": [{
-                            "flash_bytes": 753785,
+                            "flash_bytes": 753845,
                             "flash_percentage": 23,
                             "ram_bytes": 44472,
                             "ram_percentage": 13
@@ -113,7 +113,7 @@
                     },
 {"name": "ArduinoOTA/examples/OTAWebUpdater",
                     "sizes": [{
-                            "flash_bytes": 729334,
+                            "flash_bytes": 729394,
                             "flash_percentage": 23,
                             "ram_bytes": 39440,
                             "ram_percentage": 12
@@ -198,7 +198,7 @@
                     },
 {"name": "ArduinoOTA/examples/OTAWebUpdater",
                     "sizes": [{
-                            "flash_bytes": 780802,
+                            "flash_bytes": 780874,
                             "flash_percentage": 24,
                             "ram_bytes": 38452,
                             "ram_percentage": 11
@@ -283,7 +283,7 @@
                     },
 {"name": "ArduinoOTA/examples/OTAWebUpdater",
                     "sizes": [{
-                            "flash_bytes": 806125,
+                            "flash_bytes": 806185,
                             "flash_percentage": 25,
                             "ram_bytes": 47148,
                             "ram_percentage": 14

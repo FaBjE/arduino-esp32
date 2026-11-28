@@ -238,9 +238,9 @@
                     },
 {"name": "HTTPUpdateServer/examples/WebUpdater",
                     "sizes": [{
-                            "flash_bytes": 796606,
+                            "flash_bytes": 797384,
                             "flash_percentage": 25,
-                            "ram_bytes": 38540,
+                            "ram_bytes": 38548,
                             "ram_percentage": 11
                             }]
                     },

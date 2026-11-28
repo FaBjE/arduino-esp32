@@ -246,7 +246,7 @@
                     },
 {"name": "WebServer/examples/AdvancedWebServer",
                     "sizes": [{
-                            "flash_bytes": 789266,
+                            "flash_bytes": 789338,
                             "flash_percentage": 25,
                             "ram_bytes": 38268,
                             "ram_percentage": 11
@@ -254,7 +254,7 @@
                     },
 {"name": "WebServer/examples/FSBrowser",
                     "sizes": [{
-                            "flash_bytes": 824582,
+                            "flash_bytes": 824654,
                             "flash_percentage": 26,
                             "ram_bytes": 38204,
                             "ram_percentage": 11
@@ -262,7 +262,7 @@
                     },
 {"name": "WebServer/examples/HelloServer",
                     "sizes": [{
-                            "flash_bytes": 788116,
+                            "flash_bytes": 788188,
                             "flash_percentage": 25,
                             "ram_bytes": 38268,
                             "ram_percentage": 11
